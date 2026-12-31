@@ -9,6 +9,13 @@
         "imageUrl":  "https://raw.githubusercontent.com/exdeon/Jellyfin-Nextcloud-SSO/main/Branding/Logo.png",
         "versions":  [
                          {
+                             "version":  "1.0.0.4",
+                             "targetAbi":  "12.4.0.0",
+                             "sourceUrl":  "https://github.com/exdeon/Jellyfin-Nextcloud-SSO/releases/download/v1.0.0.4/Nextcloud-OAuth2-1.0.0.4.zip",
+                             "checksum":  "53D4715F57E4140D5D53F2964CE7F93F",
+                             "changelog":  "Протестирована совместимость с Jellyfin 12.2–12.4."
+                         },
+                         {
                              "version":  "1.0.0.3",
                              "targetAbi":  "12.1.0.0",
                              "sourceUrl":  "https://github.com/exdeon/Jellyfin-Nextcloud-SSO/releases/download/v1.0.0.3/Nextcloud-OAuth2-1.0.0.3.zip",

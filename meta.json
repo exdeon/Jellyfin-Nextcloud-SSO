@@ -5,8 +5,8 @@
   "category": "Authentication",
   "owner": "exdeon",
   "overview": "Позволяет пользователям входить в Jellyfin через Nextcloud.",
-  "targetAbi": "12.1.0.0",
-  "frameworkVersion": "12.1.0",
+  "targetAbi": "12.4.0.0",
+  "frameworkVersion": "12.4.0",
   "imagePath": "Logo.png",
-  "version": "1.0.0.3"
+  "version": "1.0.0.4"
 }
